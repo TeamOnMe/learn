@@ -235,7 +235,7 @@
       });
     });
     var html = '<h1>Учимся по шагам</h1>' +
-      '<div class="goal">8 недель · 24 темы · теория, тест с меняющимися вопросами и практика; в конце недели — общий тест и 4 задания, включая код.</div>' +
+      '<div class="goal">' + content.weeks.length + ' недель · ' + totalTopics + ' тем · теория, тест с меняющимися вопросами и практика; в конце недели — общий тест и 4 задания, включая код. Неделя 9 — бонус про оконные функции.</div>' +
       '<div class="card">' +
       '<div class="hrow"><span>Пройдено тем</span><span class="hval">' + doneTopics + ' из ' + totalTopics + '</span></div>' +
       '<div class="pbar"><i style="width:' + Math.round(doneTopics / totalTopics * 100) + '%"></i></div>' +
